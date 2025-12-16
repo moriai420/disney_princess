@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> QUIZ quale principessa disney sei </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Quale principessa disney sei?</h1>
+        <p>Rispondi alle domande per scoprire il tuo alter ego regale!</p>
+    </header>
+
+    <div id="quiz-container">
+        <div class="domanda">
+            <h2>1. Qual è la tua attività preferita nel tempo libero?</h2>
+            <label><input type="radio" name="q1" value="Ariel"> nuotare nel mare respirando </label><br>
+            <label><input type="radio" name="q1" value="Belle"> fare amicizia con gli ordi e poi farti sborrare dentro</label><br>
+            <label><input type="radio" name="q1" value="Cenerentola"> fatti prendere per il culo </label><br>
+            <label><input type="radio" name="q1" value="Mulan"> fingerti un uomo (sei trans) </label><br>
+            <label><input type="radio" name="q1" value="Biancaneve"> scoparti i nani </label><br>
+        </div>
+
+        <div class="domanda">
+            <h2>2. Quale è il tuo grande sogno?</h2>
+            <label><input type="radio" name="q2" value="Mulan"> arruolarti nell'esercito e limonare una bella donnina </label><br>
+            <label><input type="radio" name="q2" value="Biancaneve"> uccidere la tua finta mamma </label><br>
+            <label><input type="radio" name="q2" value="Belle"> un uomo che ti mantenga </label><br>
+            <label><input type="radio" name="q2" value="Cenerentola"> una vita </label><br>
+            <label><input type="radio" name="q2" value="Ariel"> un bel maschione da limonare </label><br>
+        </div>
+
+         <div class="domanda">
+            <h2>3. qual'è il tuo cibo preferito?</h2>
+            <label><input type="radio" name="q3" value="Belle"> non lo so </label><br>
+            <label><input type="radio" name="q3" value="Mulan"> il drago? il riso? le tette? non ne sono più sicura  </label><br>
+            <label><input type="radio" name="q3" value="Biancaneve"> carne di bambi cotto al forno...ops</label><br>
+            <label><input type="radio" name="q3" value="Ariel"> gamberetti\cazzi bianchi </label><br>
+            <label><input type="radio" name="q3" value="Cenerentola"> carne umana specialmente delle troie come le mi' sorelle </label><br>
+        </div>
+        
+        <button id="calcola-risultato">Scopri la Principessa!</button>
+    </div>
+
+    <div id="risultato" style="display:none;">
+        <h2>Sei... <span id="principessa-nome"></span>!</h2>
+        <p id="descrizione-risultato"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
